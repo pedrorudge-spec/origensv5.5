@@ -1,0 +1,1 @@
+// Componente com exportação PDF/CSV e gráficos interativos
